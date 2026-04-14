@@ -1,0 +1,166 @@
+{
+  "status": "success",
+  "data": {
+    "root": "أحمد محمد",
+    "nodes": [
+      {
+        "id": 1,
+        "label": "محمد",
+        "description": "الابن الأول",
+        "value": "الجيل الأول",
+        "parentId": "root"
+      },
+      {
+        "id": 2,
+        "label": "فاطمة",
+        "description": "الابنة الأولى",
+        "value": "الجيل الأول",
+        "parentId": "root"
+      },
+      {
+        "id": 3,
+        "label": "علي",
+        "description": "الابن الثاني",
+        "value": "الجيل الأول",
+        "parentId": "root"
+      },
+
+      {
+        "id": 4,
+        "label": "عمر",
+        "description": "ابن محمد",
+        "value": "الجيل الثاني",
+        "parentId": 1
+      },
+      {
+        "id": 5,
+        "label": "خديجة",
+        "description": "ابنة محمد",
+        "value": "الجيل الثاني",
+        "parentId": 1
+      },
+
+      {
+        "id": 6,
+        "label": "يوسف",
+        "description": "ابن فاطمة",
+        "value": "الجيل الثاني",
+        "parentId": 2
+      },
+      {
+        "id": 7,
+        "label": "مريم",
+        "description": "ابنة فاطمة",
+        "value": "الجيل الثاني",
+        "parentId": 2
+      },
+
+      {
+        "id": 8,
+        "label": "حسن",
+        "description": "ابن علي",
+        "value": "الجيل الثاني",
+        "parentId": 3
+      },
+
+      {
+        "id": 9,
+        "label": "زينب",
+        "description": "حفيدة محمد (بنت عمر)",
+        "value": "الجيل الثالث",
+        "parentId": 4
+      },
+      {
+        "id": 10,
+        "label": "أحمد",
+        "description": "حفيد محمد (ابن عمر)",
+        "value": "الجيل الثالث",
+        "highlighted": true,
+        "parentId": 4
+      },
+
+      {
+        "id": 11,
+        "label": "سارة",
+        "description": "حفيدة محمد (بنت خديجة)",
+        "value": "الجيل الثالث",
+        "parentId": 5
+      },
+
+      {
+        "id": 12,
+        "label": "عبدالله",
+        "description": "حفيد فاطمة (ابن يوسف)",
+        "value": "الجيل الثالث",
+        "parentId": 6
+      },
+
+      {
+        "id": 13,
+        "label": "نور",
+        "description": "حفيدة فاطمة (بنت مريم)",
+        "value": "الجيل الثالث",
+        "parentId": 7
+      },
+
+      {
+        "id": 14,
+        "label": "ياسمين",
+        "description": "حفيدة علي (بنت حسن)",
+        "value": "الجيل الثالث",
+        "parentId": 8
+      },
+
+      {
+        "id": 15,
+        "label": "كريم",
+        "description": "الجيل الرابع",
+        "value": "الجيل الرابع",
+        "parentId": 10
+      },
+      {
+        "id": 16,
+        "label": "ليلى",
+        "description": "الجيل الرابع",
+        "value": "الجيل الرابع",
+        "parentId": 10
+      },
+      {
+        "id": 17,
+        "label": "طارق",
+        "description": "الجيل الرابع",
+        "value": "الجيل الرابع",
+        "parentId": 12
+      },
+      {
+        "id": 18,
+        "label": "هدى",
+        "description": "الجيل الرابع",
+        "value": "الجيل الرابع",
+        "parentId": 13
+      },
+
+      {
+        "id": 19,
+        "label": "سامي",
+        "description": "الجيل الخامس",
+        "value": "الجيل الخامس",
+        "parentId": 15
+      },
+      {
+        "id": 20,
+        "label": "رنا",
+        "description": "الجيل الخامس",
+        "value": "الجيل الخامس",
+        "parentId": 15
+      },
+      {
+        "id": 21,
+        "label": "علاء",
+        "description": "الجيل الخامس",
+        "value": "الجيل الخامس",
+        "parentId": 17
+      }
+    ]
+  }
+}

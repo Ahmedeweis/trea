@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <!-- إعدادات أساسية للمتصفح لضبط الترميز ودعم الشاشات الحديثة -->
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+  <meta http-equiv="x-ua-compatible" content="IE=edge" />
+  <!-- لون شريط العنوان في المتصفح والموبايل -->
+  <meta name="theme-color" content="#FDC700" />
+  <!-- تفعيل وضع التطبيق على أندرويد (إزالة شريط العنوان عند التثبيت) -->
+  <meta name="mobile-web-app-capable" content="yes" />
+  <!-- تفعيل وضع التطبيق على iOS (Standalone) -->
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <!-- تحديد شكل شريط الحالة في iOS عند التشغيل من الشاشة الرئيسية -->
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <!-- منع iOS من اعتقاد أن الأرقام أرقام هواتف/إيميلات -->
+  <meta name="format-detection" content="telephone=no,email=no,address=no" />
+  <!-- عنوان الصفحة ووصف SEO يظهر في Google -->
+  <title>PRESS Play</title>
+  <!-- وصف SEO يظهر في Google -->
+  <meta name="description"
+    content="لعبة صحفية تفاعلية: بوت يسألك أسئلة في مواقف واقعية، تجاوب بسرعة، تكسب نقاط أو تخسر… وفي النهاية يظهر لك السكور. Press Play وابدأ التحدي!" />
+  <!-- إعدادات Open Graph لتحسين مشاركة الرابط على فيسبوك وواتساب -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Press Play – لعبة الصحفيين" />
+  <meta property="og:title" content="Press Play – لعبة الصحفيين" />
+  <meta property="og:description"
+    content="ادخل في تجربة صحفية حقيقية! جاوب على أسئلة بوت تفاعلي، اجمع نقاط، واطلع سكورك النهائي. لعبة سريعة وممتعة للموبايل والويب." />
+  <meta property="og:image" content="/social-share.png" />
+  <meta property="og:url" content="https://your-game.example/" />
+  <!-- إعدادات Twitter Card لتحسين الظهور عند مشاركة الرابط -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Press Play – لعبة الصحفيين" />
+  <meta name="twitter:description"
+    content="جاوب على أسئلة بوت ذكي في مواقف صحفية واقعية… اجمع نقاطك وشوف سكورك النهائي! اضغط Play وابدأ التحدي." />
+  <meta name="twitter:image" content="/social-share.png" />
+  <!-- أيقونات المتصفح (فاڤيكون) وأيقونة iOS -->
+  <link rel="icon" href="/favicon-32.png" sizes="32x32" />
+  <link rel="icon" href="/favicon-16.png" sizes="16x16" />
+  <link rel="apple-touch-icon" href="https://journalist-game.vercel.app/src/assets/imgs/logo.png" />
+  <!-- ملف manifest الخاص بالـ PWA (الاسم – الأيقونات – ألوان التطبيق) -->
+  <link rel="manifest" href="/manifest.json" />
+  <!-- تهيئة اتصال مبكر بخوادم الخطوط لتسريع تحميلها -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <!-- استيراد خط Rubik من Google Fonts للواجهة -->
+  <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;700&display=swap" rel="stylesheet" />
+  <!-- استيراد خط Cairo للنصوص العربية -->
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <!-- تحميل الخط البرمجي (LOCALLY) قبل الحاجة له — يقلّل الوميض -->
+  <link rel="preload" href="/src/assets/fonts/Rubik-Regular.woff2" as="font" type="font/woff2" crossorigin>
+  <!-- Preload لملف جافاسكريبت الرئيسي لتسريع بدء التطبيق -->
+  <link rel="preload" href="/src/main.js" as="script">
+  <!-- لون خاص لـ Windows Tiles عند التثبيت -->
+  <meta name="msapplication-TileColor" content="#0f1724" />
+  <!-- عنوان التطبيق عند إضافته كشورت كت على iPhone -->
+  <meta name="apple-mobile-web-app-title" content="Press Play" />
+</head>
+
+<body>
+  <div id="app"></div>
+  <script type="module" src="/src/main.js"></script>
+</body>
+
+</html>
